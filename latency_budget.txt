@@ -1,0 +1,14 @@
+Stage                                      ms  source       note
+------------------------------------------------------------------------------------------
+SDK batch flush interval                 1000  [Assumed   ] SDK sends every ~1s; cannot change SDK, so this is fixed
+Edge collector -> Kinesis PUT              80  [Benchmarked] ALB+Fargate PutRecords p99
+Kinesis propagation                       200  [Benchmarked] enhanced fan-out consumer p99
+Stream processor (enrich+identity)        150  [Estimated ] in-memory enrich + Redis lookup
+ClickHouse async insert visible           800  [Benchmarked] async_insert_busy_timeout ~1s p99
+Dashboard query + push                    300  [Estimated ] materialized view + websocket push
+------------------------------------------------------------------------------------------
+TOTAL p99 (est)                          2530  vs target 5000 ms
+HEADROOM                                 2470  ms
+
+NOTE: SDK flush (1000ms) dominates and is FIXED by the no-SDK-change constraint.
+Compute-side p99 budget is 1530 ms of the remaining 4000 ms.

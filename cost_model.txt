@@ -1,0 +1,21 @@
+=== CAPACITY ===
+[Estimated] avg EPS           : 579
+[Estimated] peak EPS (10x)    : 5,787
+[Estimated] avg throughput    : 0.52 MB/s
+[Estimated] peak throughput   : 5.21 MB/s
+[Estimated] Kinesis shards    : 6 (max of 5 by MB/s, 6 by rec/s)
+[Estimated] raw/mo            : 1.35 TB
+[Estimated] hot stored (comp) : 0.16 TB
+
+=== MONTHLY COST (USD) ===
+  Kinesis (shards+PUT)           $        87
+  Fargate stream proc            $       360
+  ClickHouse (EC2+EBS)           $       854
+  S3 raw lake                    $        31
+  Redis (rt state)               $       330
+  Ingest edge (ALB+collector)    $       700
+  Observability                  $       500
+  ------------------------------------------
+  TOTAL                          $     2,862
+  CEILING [Observed-from-brief]  $    50,000
+  HEADROOM                       $    47,138 (94%)

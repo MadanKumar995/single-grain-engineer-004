@@ -1,0 +1,6 @@
+drain= 6000/s  loss=    0.0%  dup_pre=2.0455%
+drain= 4000/s  loss=    0.0%  dup_pre=1.7809%
+drain= 3000/s  loss= 17.003%  dup_pre=0.4618%
+drain= 2000/s  loss=38.0105%  dup_pre=0.4127%
+drain= 1500/s  loss=48.6336%  dup_pre=0.4065%
+drain= 1000/s  loss=59.1879%  dup_pre=0.4024%

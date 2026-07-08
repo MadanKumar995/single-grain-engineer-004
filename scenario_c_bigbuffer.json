@@ -1,0 +1,21 @@
+{
+  "config": {
+    "seconds": 300,
+    "base_eps": 580,
+    "spike_mult": 10,
+    "buffer_capacity": 2000000,
+    "drain_eps": 1000,
+    "p_retry": 0.02,
+    "tenants": 500,
+    "seed": 42
+  },
+  "distinct_logical_events": 696000,
+  "total_produced_incl_retries": 710534,
+  "accepted_unique": 696000,
+  "duplicates_suppressed_by_dedup": 14534,
+  "dropped_backpressure": 0,
+  "loss_count": 0,
+  "loss_pct": 0.0,
+  "dup_rate_pre_dedup_pct": 2.0455,
+  "dup_rate_post_dedup_pct": 0.0
+}
